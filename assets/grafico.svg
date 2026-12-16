@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="262" viewBox="0 0 760 262" font-family="Verdana, sans-serif">
+<rect width="760" height="262" fill="#050d1f"/>
+<text x="40" y="46" font-size="23" fill="#eaf2ff">ARA 146 — Direitos Básicos</text>
+<text x="40" y="72" font-size="14" fill="#8fb3e8">prazos típicos em dias (regras gerais, conteúdo educacional)</text>
+<text x="40" y="120" font-size="13" fill="#cfe1ff">compra-online: Arrependimento em 7 dias</text>
+<rect x="40" y="126" width="33" height="14" rx="7" fill="#38bdf8"/><text x="85" y="138" font-size="14" fill="#7dd3fc">7 dias</text>
+<text x="40" y="164" font-size="13" fill="#cfe1ff">produto-defeito: Conserto em até 30 dias</text>
+<rect x="40" y="170" width="140" height="14" rx="7" fill="#38bdf8"/><text x="192" y="182" font-size="14" fill="#7dd3fc">30 dias</text>
+<text x="40" y="208" font-size="13" fill="#cfe1ff">produto-defeito: Garantia legal: 90 dias (durável)</text>
+<rect x="40" y="214" width="420" height="14" rx="7" fill="#38bdf8"/><text x="472" y="226" font-size="14" fill="#7dd3fc">90 dias</text>
+<text x="40" y="246" font-size="12" fill="#5b7bab">educacional, não é aconselhamento jurídico · 127.0.0.1:1460</text>
+</svg>
